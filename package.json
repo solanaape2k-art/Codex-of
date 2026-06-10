@@ -1,0 +1,11 @@
+{
+  "name": "codex-of-trading-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "backtest": "python3 scripts/backtest_strategies.py",
+    "check": "node --check src/app.js && node --check src/strategyResults.js"
+  },
+  "devDependencies": {}
+}
